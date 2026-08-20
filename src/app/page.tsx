@@ -149,8 +149,7 @@ export default function Home() {
           <div className="md:col-span-5 space-y-5 text-muted text-base sm:text-lg leading-relaxed">
             <p>
               The <span className="text-fg">RADIKAL</span> chrome flask wasn&apos;t just a bottle — it was a benchmark.
-              Collectors hoarded them. Friends never gave them back. For years, the only way to get one was a
-              second-hand market that knew exactly what it had.
+              Collectors hoarded them. Friends never gave them back. Those who used it still remember it.
             </p>
             <p>
               We rebuilt the lab. We re-engineered the chemistry. We kept the iconic shell.
